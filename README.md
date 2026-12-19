@@ -6,6 +6,11 @@
   <!-- repo-tagline:end -->
 </p>
 
+<p align="center">
+  <a href="https://github.com/tsilva/gmail2obsidian/actions/workflows/ci.yml?query=branch%3Amain"><img src="https://img.shields.io/github/actions/workflow/status/tsilva/gmail2obsidian/ci.yml?branch=main&amp;label=CI" alt="CI workflow status on main" /></a>
+  <a href="https://github.com/tsilva/gmail2obsidian/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue" alt="MIT license" /></a>
+</p>
+
 gmail2obsidian turns labeled Gmail threads into tasks in existing Obsidian
 Markdown files on Google Drive. Open the Apps Script web app and confirm the
 flush. Successfully imported threads have their processed label removed
